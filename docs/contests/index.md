@@ -11,7 +11,7 @@ description: >-
 ![Kp](https://img.shields.io/badge/Kp_3.33-Unsettled-ffea00?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Unsettled-ffea00?style=flat-square)
 
-*Updated 12:03 UTC 2026-11-28*
+*Updated 15:01 UTC 2026-11-28*
 
 ---
 
@@ -36,12 +36,12 @@ description: >-
 
 | Destination | 10m | 15m | 20m | 40m | 80m | 160m | 
 |-------------|-----|-----|-----|-----|-----|-----|
-| Europe (JN48) | — | — | CW | CW | CW | CW | 
-| Japan (PM95) | — | — | WSPR | FT8 | FT8 | FT8 | 
-| S. America (GG87) | — | — | FT8 | FT8 | FT8 | FT8 | 
-| Africa (KG33) | — | — | WSPR | WSPR | FT8 | FT8 | 
-| Oceania (QF56) | — | — | FT8 | FT8 | FT8 | FT8 | 
-| Caribbean (FK68) | — | — | FT8 | FT8 | FT8 | WSPR | 
+| Europe (JN48) | RTTY | CW | CW | CW | CW | CW | 
+| Japan (PM95) | WSPR | WSPR | WSPR | WSPR | WSPR | FT8 | 
+| S. America (GG87) | CW | FT8 | FT8 | WSPR | WSPR | WSPR | 
+| Africa (KG33) | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR | 
+| Oceania (QF56) | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR | 
+| Caribbean (FK68) | CW | FT8 | FT8 | WSPR | WSPR | WSPR | 
 
 ---
 
@@ -65,9 +65,9 @@ description: >-
 |-------------|-----|
 | Europe (JN48) | CW | 
 | Japan (PM95) | FT8 | 
-| S. America (GG87) | FT8 | 
-| Africa (KG33) | FT8 | 
-| Oceania (QF56) | FT8 | 
+| S. America (GG87) | WSPR | 
+| Africa (KG33) | WSPR | 
+| Oceania (QF56) | WSPR | 
 | Caribbean (FK68) | WSPR | 
 
 ---
@@ -90,12 +90,12 @@ description: >-
 
 | Destination | 10m | 
 |-------------|-----|
-| Europe (JN48) | — | 
-| Japan (PM95) | — | 
-| S. America (GG87) | — | 
-| Africa (KG33) | — | 
-| Oceania (QF56) | — | 
-| Caribbean (FK68) | — | 
+| Europe (JN48) | RTTY | 
+| Japan (PM95) | WSPR | 
+| S. America (GG87) | CW | 
+| Africa (KG33) | FT8 | 
+| Oceania (QF56) | FT8 | 
+| Caribbean (FK68) | CW | 
 
 ---
 
