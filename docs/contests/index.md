@@ -8,10 +8,10 @@ description: >-
 # Contest Calendar
 
 ![SFI](https://img.shields.io/badge/SFI_91-Moderate-ffea00?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_3.33-Unsettled-ffea00?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_3.67-Unsettled-ffea00?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Unsettled-ffea00?style=flat-square)
 
-*Updated 15:01 UTC 2026-11-28*
+*Updated 18:00 UTC 2026-11-28*
 
 ---
 
@@ -32,16 +32,16 @@ description: >-
 
 *Largest CW contest — worldwide activity on all HF bands*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 91, Kp 3.33)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 91, Kp 3.67)**
 
 | Destination | 10m | 15m | 20m | 40m | 80m | 160m | 
 |-------------|-----|-----|-----|-----|-----|-----|
-| Europe (JN48) | RTTY | CW | CW | CW | CW | CW | 
-| Japan (PM95) | WSPR | WSPR | WSPR | WSPR | WSPR | FT8 | 
-| S. America (GG87) | CW | FT8 | FT8 | WSPR | WSPR | WSPR | 
-| Africa (KG33) | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR | 
-| Oceania (QF56) | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR | 
-| Caribbean (FK68) | CW | FT8 | FT8 | WSPR | WSPR | WSPR | 
+| Europe (JN48) | CW | CW | CW | CW | CW | CW | 
+| Japan (PM95) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | 
+| S. America (GG87) | CW | CW | FT8 | — | — | — | 
+| Africa (KG33) | FT8 | FT8 | FT8 | WSPR | WSPR | WSPR | 
+| Oceania (QF56) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | 
+| Caribbean (FK68) | CW | CW | FT8 | — | — | — | 
 
 ---
 
@@ -59,16 +59,16 @@ description: >-
 
 *Top Band CW — 160m only, 42 hours from Friday evening*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 91, Kp 3.33)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 91, Kp 3.67)**
 
 | Destination | 160m | 
 |-------------|-----|
 | Europe (JN48) | CW | 
 | Japan (PM95) | FT8 | 
-| S. America (GG87) | WSPR | 
+| S. America (GG87) | — | 
 | Africa (KG33) | WSPR | 
-| Oceania (QF56) | WSPR | 
-| Caribbean (FK68) | WSPR | 
+| Oceania (QF56) | FT8 | 
+| Caribbean (FK68) | — | 
 
 ---
 
@@ -86,12 +86,12 @@ description: >-
 
 *10 meters only — SSB and CW, great solar cycle indicator*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 91, Kp 3.33)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 91, Kp 3.67)**
 
 | Destination | 10m | 
 |-------------|-----|
-| Europe (JN48) | RTTY | 
-| Japan (PM95) | WSPR | 
+| Europe (JN48) | CW | 
+| Japan (PM95) | FT8 | 
 | S. America (GG87) | CW | 
 | Africa (KG33) | FT8 | 
 | Oceania (QF56) | FT8 | 
