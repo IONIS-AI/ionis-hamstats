@@ -1,6 +1,6 @@
 # ARRL International DX Contest — SSB
 
-![SFI](https://img.shields.io/badge/SFI_91-Moderate-ffea00?style=flat-square)
+![SFI](https://img.shields.io/badge/SFI_100-Moderate-2ea043?style=flat-square)
 ![Kp](https://img.shields.io/badge/Kp_3.67-Unsettled-ffea00?style=flat-square)
 
 **SSB · ARRL · March 07–07, 2026**

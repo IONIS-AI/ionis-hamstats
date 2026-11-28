@@ -7,11 +7,11 @@ description: >-
 
 # Contest Calendar
 
-![SFI](https://img.shields.io/badge/SFI_91-Moderate-ffea00?style=flat-square)
+![SFI](https://img.shields.io/badge/SFI_100-Moderate-2ea043?style=flat-square)
 ![Kp](https://img.shields.io/badge/Kp_3.67-Unsettled-ffea00?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Unsettled-ffea00?style=flat-square)
 
-*Updated 18:00 UTC 2026-11-28*
+*Updated 21:01 UTC 2026-11-28*
 
 ---
 
@@ -32,15 +32,15 @@ description: >-
 
 *Largest CW contest — worldwide activity on all HF bands*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 91, Kp 3.67)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 100, Kp 3.67)**
 
 | Destination | 10m | 15m | 20m | 40m | 80m | 160m | 
 |-------------|-----|-----|-----|-----|-----|-----|
-| Europe (JN48) | CW | CW | CW | CW | CW | CW | 
-| Japan (PM95) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | 
-| S. America (GG87) | CW | CW | FT8 | — | — | — | 
-| Africa (KG33) | FT8 | FT8 | FT8 | WSPR | WSPR | WSPR | 
-| Oceania (QF56) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | 
+| Europe (JN48) | FT8 | FT8 | CW | CW | CW | CW | 
+| Japan (PM95) | CW | CW | CW | CW | CW | CW | 
+| S. America (GG87) | CW | CW | CW | — | — | — | 
+| Africa (KG33) | FT8 | FT8 | WSPR | WSPR | WSPR | WSPR | 
+| Oceania (QF56) | CW | CW | CW | — | — | — | 
 | Caribbean (FK68) | CW | CW | FT8 | — | — | — | 
 
 ---
@@ -59,15 +59,15 @@ description: >-
 
 *Top Band CW — 160m only, 42 hours from Friday evening*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 91, Kp 3.67)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 100, Kp 3.67)**
 
 | Destination | 160m | 
 |-------------|-----|
 | Europe (JN48) | CW | 
-| Japan (PM95) | FT8 | 
+| Japan (PM95) | CW | 
 | S. America (GG87) | — | 
 | Africa (KG33) | WSPR | 
-| Oceania (QF56) | FT8 | 
+| Oceania (QF56) | — | 
 | Caribbean (FK68) | — | 
 
 ---
@@ -86,15 +86,15 @@ description: >-
 
 *10 meters only — SSB and CW, great solar cycle indicator*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 91, Kp 3.67)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 100, Kp 3.67)**
 
 | Destination | 10m | 
 |-------------|-----|
-| Europe (JN48) | CW | 
-| Japan (PM95) | FT8 | 
+| Europe (JN48) | FT8 | 
+| Japan (PM95) | CW | 
 | S. America (GG87) | CW | 
 | Africa (KG33) | FT8 | 
-| Oceania (QF56) | FT8 | 
+| Oceania (QF56) | CW | 
 | Caribbean (FK68) | CW | 
 
 ---
