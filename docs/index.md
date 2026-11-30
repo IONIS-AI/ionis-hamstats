@@ -28,7 +28,7 @@ For technical details on the model and methodology, see
 ![Kp](https://img.shields.io/badge/Kp_1.33-Quiet-teal?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
 
-*Updated 12:00 UTC · NOAA SWPC*
+*Updated 15:00 UTC · NOAA SWPC*
 
 ---
 
@@ -64,12 +64,12 @@ For technical details on the model and methodology, see
 
 | Destination | 10m | 12m | 15m | 17m | 20m | 30m | 40m | 60m | 80m | 160m |
 |-------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Europe (JN48) | — | — | — | CW | CW | CW | CW | CW | CW | CW |
-| Japan (PM95) | — | — | — | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
-| S. America (GG87) | — | — | — | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
-| Africa (KG33) | — | — | — | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
-| Oceania (QF56) | — | — | — | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
-| Caribbean (FK68) | — | — | — | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
+| Europe (JN48) | RTTY | RTTY | RTTY | RTTY | RTTY | CW | CW | CW | CW | CW |
+| Japan (PM95) | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | FT8 | FT8 | FT8 | FT8 |
+| S. America (GG87) | CW | CW | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
+| Africa (KG33) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
+| Oceania (QF56) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
+| Caribbean (FK68) | CW | CW | CW | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR |
 
 *Mode thresholds: SSB &ge; +3 dB, RTTY &ge; -5 dB, CW &ge; -15 dB, FT8 &ge; -21 dB, WSPR &ge; -28 dB.
 Predictions update every 3 hours with current solar conditions.*
@@ -83,15 +83,15 @@ RBN archives lag ~24 hours; zeroes indicate no data in the window, not band clos
 
 | Band | WSPR Spots | RBN Spots | PSKR Spots | Peak SNR | Status |
 |------|-----------|-----------|------------|----------|--------|
-| 10m | 68,360 | 0 | 0 | +43 dB | Strong |
-| 12m | 45,014 | 0 | 0 | +40 dB | Open |
-| 15m | 173,430 | 0 | 0 | +43 dB | Strong |
-| 17m | 203,162 | 0 | 0 | +44 dB | Strong |
-| 20m | 928,199 | 0 | 0 | +44 dB | Strong |
-| 30m | 471,588 | 0 | 0 | +42 dB | Strong |
-| 40m | 897,323 | 0 | 0 | +42 dB | Strong |
-| 80m | 189,265 | 0 | 0 | +40 dB | Strong |
-| 160m | 27,986 | 0 | 0 | +43 dB | Open |
+| 10m | 48,737 | 0 | 0 | +43 dB | Open |
+| 12m | 35,383 | 0 | 0 | +40 dB | Open |
+| 15m | 133,671 | 0 | 0 | +43 dB | Strong |
+| 17m | 154,825 | 0 | 0 | +44 dB | Strong |
+| 20m | 619,158 | 0 | 0 | +44 dB | Strong |
+| 30m | 289,382 | 0 | 0 | +39 dB | Strong |
+| 40m | 523,648 | 0 | 0 | +42 dB | Strong |
+| 80m | 120,227 | 0 | 0 | +40 dB | Strong |
+| 160m | 24,286 | 0 | 0 | +43 dB | Open |
 
 ---
 
