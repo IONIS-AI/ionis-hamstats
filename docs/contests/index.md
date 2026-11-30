@@ -8,10 +8,10 @@ description: >-
 # Contest Calendar
 
 ![SFI](https://img.shields.io/badge/SFI_102-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_1.33-Quiet-teal?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_1.67-Quiet-teal?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
 
-*Updated 00:02 UTC 2026-11-30*
+*Updated 03:02 UTC 2026-11-30*
 
 ---
 
@@ -31,15 +31,15 @@ description: >-
 
 *Top Band CW — 160m only, 42 hours from Friday evening*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 102, Kp 1.33)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 102, Kp 1.67)**
 
 | Destination | 160m | 
 |-------------|-----|
-| Europe (JN48) | RTTY | 
-| Japan (PM95) | — | 
+| Europe (JN48) | CW | 
+| Japan (PM95) | FT8 | 
 | S. America (GG87) | FT8 | 
 | Africa (KG33) | WSPR | 
-| Oceania (QF56) | — | 
+| Oceania (QF56) | FT8 | 
 | Caribbean (FK68) | FT8 | 
 
 ---
@@ -58,16 +58,16 @@ description: >-
 
 *10 meters only — SSB and CW, great solar cycle indicator*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 102, Kp 1.33)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 102, Kp 1.67)**
 
 | Destination | 10m | 
 |-------------|-----|
-| Europe (JN48) | FT8 | 
-| Japan (PM95) | RTTY | 
-| S. America (GG87) | CW | 
-| Africa (KG33) | FT8 | 
-| Oceania (QF56) | CW | 
-| Caribbean (FK68) | FT8 | 
+| Europe (JN48) | — | 
+| Japan (PM95) | — | 
+| S. America (GG87) | — | 
+| Africa (KG33) | — | 
+| Oceania (QF56) | — | 
+| Caribbean (FK68) | — | 
 
 ---
 
