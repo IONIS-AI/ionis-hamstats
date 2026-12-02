@@ -7,10 +7,10 @@ description: >-
 # Band Reports
 
 ![SFI](https://img.shields.io/badge/SFI_108-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_2.0-Quiet-teal?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_1.33-Quiet-teal?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Quiet_+_Radio_Blackout-teal?style=flat-square)
 
-*Updated 18:00 UTC 2026-12-02*
+*Updated 21:00 UTC 2026-12-02*
 
 Per-band propagation reports generated from measured spot data across all
 sources. Each page shows activity from the last 24 hours with spot volume,
@@ -22,13 +22,13 @@ Select a band from the navigation to see its current report.
 
 | Band | Freq (MHz) | WSPR | RBN | PSKR | Peak SNR | Status |
 |------|-----------|------|-----|------|----------|--------|
-| [160m](160m.md) | 1.8 | 11,334 | 3,723 | 0 | +55 dB | Open |
-| [80m](80m.md) | 3.5 | 50,787 | 41,996 | 0 | +60 dB | Strong |
+| [160m](160m.md) | 1.8 | 365 | 2,824 | 0 | +55 dB | Open |
+| [80m](80m.md) | 3.5 | 1,364 | 22,098 | 0 | +60 dB | Open |
 | [60m](60m.md) | 5.3 | — | — | — | — | — |
-| [40m](40m.md) | 7.0 | 135,721 | 36,591 | 0 | +69 dB | Strong |
-| [30m](30m.md) | 10.1 | 69,652 | 4,179 | 0 | +48 dB | Strong |
-| [20m](20m.md) | 14.0 | 199,986 | 19,236 | 0 | +62 dB | Strong |
-| [17m](17m.md) | 18.1 | 49,000 | 4,753 | 0 | +54 dB | Strong |
-| [15m](15m.md) | 21.0 | 50,647 | 5,517 | 0 | +52 dB | Strong |
-| [12m](12m.md) | 24.9 | 11,808 | 1,059 | 0 | +45 dB | Open |
-| [10m](10m.md) | 28.0 | 18,977 | 4,355 | 0 | +44 dB | Open |
+| [40m](40m.md) | 7.0 | 2,449 | 19,800 | 0 | +69 dB | Open |
+| [30m](30m.md) | 10.1 | 1,330 | 3,106 | 0 | +48 dB | Open |
+| [20m](20m.md) | 14.0 | 4,566 | 11,479 | 0 | +62 dB | Open |
+| [17m](17m.md) | 18.1 | 1,100 | 2,404 | 0 | +54 dB | Open |
+| [15m](15m.md) | 21.0 | 954 | 2,443 | 0 | +50 dB | Open |
+| [12m](12m.md) | 24.9 | 215 | 518 | 0 | +45 dB | Marginal |
+| [10m](10m.md) | 28.0 | 472 | 2,298 | 0 | +44 dB | Open |
