@@ -24,11 +24,11 @@ neural network trained on one of the largest curated amateur radio propagation d
 For technical details on the model and methodology, see
 [ionis-ai.com](https://ionis-ai.com/).
 
-![SFI](https://img.shields.io/badge/SFI_123-Elevated-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_1.67-Quiet-teal?style=flat-square)
-![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
+![SFI](https://img.shields.io/badge/SFI_122-Elevated-2ea043?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_3.33-Unsettled-ffea00?style=flat-square)
+![Conditions](https://img.shields.io/badge/Conditions-Unsettled-ffea00?style=flat-square)
 
-*Updated 21:02 UTC · NOAA SWPC*
+*Updated 00:01 UTC · NOAA SWPC*
 
 ---
 
@@ -60,16 +60,16 @@ For technical details on the model and methodology, see
     The predictions represent a typical path — your actual results will vary with
     your antenna and power, but the path is either open or it isn't.
 
-*IONIS predictions from KI7MT (DN13) for the current solar conditions (SFI 123, Kp 1.67).*
+*IONIS predictions from KI7MT (DN13) for the current solar conditions (SFI 122, Kp 3.33).*
 
 | Destination | 10m | 12m | 15m | 17m | 20m | 30m | 40m | 60m | 80m | 160m |
 |-------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Europe (JN48) | FT8 | FT8 | FT8 | FT8 | FT8 | CW | CW | CW | CW | CW |
-| Japan (PM95) | CW | CW | CW | CW | CW | CW | CW | CW | FT8 | FT8 |
-| S. America (GG87) | CW | CW | CW | CW | CW | CW | — | — | — | — |
-| Africa (KG33) | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR | WSPR | WSPR | WSPR |
-| Oceania (QF56) | CW | CW | CW | CW | CW | CW | — | — | — | — |
-| Caribbean (FK68) | CW | CW | CW | CW | FT8 | FT8 | — | — | — | — |
+| Europe (JN48) | WSPR | WSPR | WSPR | WSPR | FT8 | FT8 | FT8 | CW | CW | CW |
+| Japan (PM95) | CW | CW | CW | CW | CW | CW | — | — | — | — |
+| S. America (GG87) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
+| Africa (KG33) | FT8 | FT8 | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR |
+| Oceania (QF56) | CW | CW | CW | CW | FT8 | FT8 | — | — | — | — |
+| Caribbean (FK68) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
 
 *Mode thresholds: SSB &ge; +3 dB, RTTY &ge; -5 dB, CW &ge; -15 dB, FT8 &ge; -21 dB, WSPR &ge; -28 dB.
 Predictions update every 3 hours with current solar conditions.*
@@ -83,15 +83,15 @@ RBN archives lag ~24 hours; zeroes indicate no data in the window, not band clos
 
 | Band | WSPR Spots | RBN Spots | PSKR Spots | Peak SNR | Status |
 |------|-----------|-----------|------------|----------|--------|
-| 10m | 179,330 | 1,783 | 0 | +50 dB | Strong |
-| 12m | 98,300 | 407 | 0 | +46 dB | Strong |
-| 15m | 382,725 | 1,429 | 0 | +55 dB | Strong |
-| 17m | 335,831 | 2,313 | 0 | +56 dB | Strong |
-| 20m | 2.0M | 9,490 | 0 | +60 dB | Strong |
-| 30m | 1.0M | 2,269 | 0 | +48 dB | Strong |
-| 40m | 2.4M | 15,122 | 0 | +60 dB | Strong |
-| 80m | 689,209 | 13,141 | 0 | +62 dB | Strong |
-| 160m | 110,791 | 3,133 | 0 | +63 dB | Strong |
+| 10m | 165,880 | 460 | 0 | +44 dB | Strong |
+| 12m | 88,687 | 65 | 0 | +45 dB | Strong |
+| 15m | 345,731 | 245 | 0 | +50 dB | Strong |
+| 17m | 301,319 | 326 | 0 | +45 dB | Strong |
+| 20m | 1.8M | 1,720 | 0 | +60 dB | Strong |
+| 30m | 964,320 | 795 | 0 | +44 dB | Strong |
+| 40m | 2.3M | 4,232 | 0 | +55 dB | Strong |
+| 80m | 620,906 | 2,262 | 0 | +57 dB | Strong |
+| 160m | 97,194 | 964 | 0 | +63 dB | Strong |
 
 ---
 
@@ -99,11 +99,11 @@ RBN archives lag ~24 hours; zeroes indicate no data in the window, not band clos
 
 | Source | Latest Date | Total Rows | Status |
 |--------|------------|------------|--------|
-| WSPR | 2026-09-22 | 12.68B | 72 days behind |
+| WSPR | 2026-09-22 | 12.68B | 73 days behind |
 | RBN | 2026-09-21 | 2.38B | 73 days behind |
-| PSK Reporter | 2026-09-22 | 7.13B | 73 days behind |
+| PSK Reporter | 2026-09-22 | 7.13B | 74 days behind |
 | Contest | Archive | 384.4M | Static |
-| Solar | 2026-09-22 | 78,338 | 73 days behind |
+| Solar | 2026-09-22 | 78,338 | 74 days behind |
 
 ---
 
