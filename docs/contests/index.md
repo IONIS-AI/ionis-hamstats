@@ -8,42 +8,14 @@ description: >-
 # Contest Calendar
 
 ![SFI](https://img.shields.io/badge/SFI_137-Elevated-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_0.67-Quiet-teal?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_2.0-Quiet-teal?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
 
-*Updated 15:00 UTC 2026-12-06*
+*Updated 18:00 UTC 2026-12-06*
 
 ---
 
 ## Next 30 Days
-
-### ARRL 160m — ON THE AIR
-!!! success "Active Now"
-    This contest is currently running. Ends 2026-12-06 16:00 UTC.
-
-| | |
-|---|---|
-| **Start** | 2026-12-04 22:00 UTC |
-| **End** | 2026-12-06 16:00 UTC |
-| **Duration** | 42 hours |
-| **Modes** | CW |
-| **Bands** | 160m |
-| **Sponsor** | [ARRL](https://www.arrl.org/160-meter) |
-
-*Top Band CW — 160m only, 42 hours from Friday evening*
-
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 137, Kp 0.67)**
-
-| Destination | 160m | 
-|-------------|-----|
-| Europe (JN48) | CW | 
-| Japan (PM95) | WSPR | 
-| S. America (GG87) | FT8 | 
-| Africa (KG33) | WSPR | 
-| Oceania (QF56) | FT8 | 
-| Caribbean (FK68) | WSPR | 
-
----
 
 ### ARRL 10m
 **5 days** until start
@@ -59,7 +31,7 @@ description: >-
 
 *10 meters only — SSB and CW, great solar cycle indicator*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 137, Kp 0.67)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 137, Kp 2.0)**
 
 | Destination | 10m | 
 |-------------|-----|
@@ -77,7 +49,6 @@ description: >-
 
 | Contest | Date (UTC) | Start | Hours | Modes | Countdown |
 |---------|-----------|-------|-------|-------|-----------|
-| [ARRL 160m](https://www.arrl.org/160-meter) | Dec 04–06 | Fri 22:00 | 42 | CW | NOW |
 | [ARRL 10m](https://www.arrl.org/10-meter) | Dec 12–14 | Sat 00:00 | 48 | SSB/CW | 5 days |
 | [CQ 160m CW](https://www.cq160.com/) | Jan 29–31 | Fri 22:00 | 48 | CW | 7w 5d |
 | [CQ WPX RTTY](https://www.cqwpxrtty.com/) | Feb 13–15 | Sat 00:00 | 48 | RTTY | 9w 5d |
