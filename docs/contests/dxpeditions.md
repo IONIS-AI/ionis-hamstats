@@ -7,11 +7,11 @@ description: >-
 
 # DXpeditions
 
-![SFI](https://img.shields.io/badge/SFI_137-Elevated-2ea043?style=flat-square)
+![SFI](https://img.shields.io/badge/SFI_136-Elevated-2ea043?style=flat-square)
 ![Kp](https://img.shields.io/badge/Kp_1.67-Quiet-teal?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
 
-*Updated 21:00 UTC 2026-12-06*
+*Updated 00:01 UTC 2026-12-07*
 
 ---
 
