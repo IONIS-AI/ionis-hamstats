@@ -7,10 +7,10 @@ description: >-
 # Band Reports
 
 ![SFI](https://img.shields.io/badge/SFI_119-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_1.0-Quiet-teal?style=flat-square)
-![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_2.0-Quiet-teal?style=flat-square)
+![Conditions](https://img.shields.io/badge/Conditions-Quiet_+_Radio_Blackout-teal?style=flat-square)
 
-*Updated 18:02 UTC 2026-12-10*
+*Updated 21:02 UTC 2026-12-10*
 
 Per-band propagation reports generated from measured spot data across all
 sources. Each page shows activity from the last 24 hours with spot volume,
@@ -22,13 +22,13 @@ Select a band from the navigation to see its current report.
 
 | Band | Freq (MHz) | WSPR | RBN | PSKR | Peak SNR | Status |
 |------|-----------|------|-----|------|----------|--------|
-| [160m](160m.md) | 1.8 | 11,384 | 6,730 | 0 | +61 dB | Open |
-| [80m](80m.md) | 3.5 | 53,287 | 42,701 | 0 | +60 dB | Strong |
+| [160m](160m.md) | 1.8 | 132,552 | 2,821 | 0 | +54 dB | Strong |
+| [80m](80m.md) | 3.5 | 724,775 | 10,233 | 0 | +60 dB | Strong |
 | [60m](60m.md) | 5.3 | — | — | — | — | — |
-| [40m](40m.md) | 7.0 | 111,815 | 30,121 | 0 | +61 dB | Strong |
-| [30m](30m.md) | 10.1 | 66,480 | 3,734 | 0 | +48 dB | Strong |
-| [20m](20m.md) | 14.0 | 198,208 | 42,454 | 0 | +66 dB | Strong |
-| [17m](17m.md) | 18.1 | 47,522 | 2,997 | 0 | +50 dB | Strong |
-| [15m](15m.md) | 21.0 | 55,149 | 11,495 | 0 | +69 dB | Strong |
-| [12m](12m.md) | 24.9 | 15,379 | 966 | 0 | +57 dB | Open |
-| [10m](10m.md) | 28.0 | 28,585 | 7,697 | 0 | +55 dB | Open |
+| [40m](40m.md) | 7.0 | 2.6M | 12,113 | 0 | +61 dB | Strong |
+| [30m](30m.md) | 10.1 | 948,582 | 1,951 | 0 | +48 dB | Strong |
+| [20m](20m.md) | 14.0 | 1.8M | 7,894 | 0 | +65 dB | Strong |
+| [17m](17m.md) | 18.1 | 286,752 | 1,156 | 0 | +50 dB | Strong |
+| [15m](15m.md) | 21.0 | 306,885 | 1,597 | 0 | +53 dB | Strong |
+| [12m](12m.md) | 24.9 | 71,635 | 258 | 0 | +53 dB | Strong |
+| [10m](10m.md) | 28.0 | 119,160 | 2,180 | 0 | +50 dB | Strong |

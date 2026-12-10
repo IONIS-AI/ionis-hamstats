@@ -8,10 +8,10 @@ description: >-
 # Contest Calendar
 
 ![SFI](https://img.shields.io/badge/SFI_119-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_1.0-Quiet-teal?style=flat-square)
-![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_2.0-Quiet-teal?style=flat-square)
+![Conditions](https://img.shields.io/badge/Conditions-Quiet_+_Radio_Blackout-teal?style=flat-square)
 
-*Updated 18:02 UTC 2026-12-10*
+*Updated 21:02 UTC 2026-12-10*
 
 ---
 
@@ -31,12 +31,12 @@ description: >-
 
 *10 meters only — SSB and CW, great solar cycle indicator*
 
-**IONIS predictions from KI7MT (DN13) — current conditions (SFI 119, Kp 1.0)**
+**IONIS predictions from KI7MT (DN13) — current conditions (SFI 119, Kp 2.0)**
 
 | Destination | 10m | 
 |-------------|-----|
-| Europe (JN48) | CW | 
-| Japan (PM95) | FT8 | 
+| Europe (JN48) | FT8 | 
+| Japan (PM95) | CW | 
 | S. America (GG87) | CW | 
 | Africa (KG33) | FT8 | 
 | Oceania (QF56) | CW | 
