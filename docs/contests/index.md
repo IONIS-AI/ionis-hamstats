@@ -11,7 +11,7 @@ description: >-
 ![Kp](https://img.shields.io/badge/Kp_1.0-Quiet-teal?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
 
-*Updated 00:02 UTC 2026-12-13*
+*Updated 03:00 UTC 2026-12-13*
 
 ---
 
@@ -36,12 +36,12 @@ description: >-
 
 | Destination | 10m | 
 |-------------|-----|
-| Europe (JN48) | WSPR | 
-| Japan (PM95) | CW | 
-| S. America (GG87) | CW | 
-| Africa (KG33) | FT8 | 
-| Oceania (QF56) | CW | 
-| Caribbean (FK68) | FT8 | 
+| Europe (JN48) | — | 
+| Japan (PM95) | — | 
+| S. America (GG87) | — | 
+| Africa (KG33) | — | 
+| Oceania (QF56) | — | 
+| Caribbean (FK68) | — | 
 
 ---
 
