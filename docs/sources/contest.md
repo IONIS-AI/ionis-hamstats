@@ -20,7 +20,7 @@ scale for IONIS model training.
 
 | Metric | Value |
 |--------|-------|
-| **Total QSOs (`contest.bronze`)** | 387.9M |
+| **Total QSOs (`contest.bronze`)** | 397.6M |
 | **Unique Log Files** | 407K |
 | **Contests Covered** | 15 |
 | **Date Range** | 1970-01-01 to 2088-11-30 |
