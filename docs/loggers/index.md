@@ -7,11 +7,11 @@ description: >-
 
 # Contest Logger Statistics
 
-Analysis of **4747** logging software families extracted from
-**824,859** Cabrillo log submissions
+Analysis of **5019** logging software families extracted from
+**846,393** Cabrillo log submissions
 across 15 major HF contests, 2005–2025.
 
-*Updated 03:00 UTC 2026-12-21*
+*Updated 06:00 UTC 2026-12-21*
 
 !!! info "Data Source"
     Every Cabrillo log file contains a `CREATED-BY:` header identifying the logging software.
@@ -24,38 +24,38 @@ across 15 major HF contests, 2005–2025.
 
 | Rank | Logger | Submissions | Share |
 |------|--------|------------|-------|
-| 1 | **N1MM Logger+** | 395,999 | 48.01% |
-| 2 | **N3FJP** | 56,068 | 6.8% |
-| 3 | **Win-Test** | 43,552 | 5.28% |
-| 4 | **WriteLog** | 29,785 | 3.61% |
-| 5 | **CTESTWIN** | 28,012 | 3.4% |
-| 6 | **TR4W** | 25,814 | 3.13% |
-| 7 | **Unknown** | 25,298 | 3.07% |
-| 8 | **UCXLog** | 23,985 | 2.91% |
-| 9 | **QARTest** | 23,255 | 2.82% |
-| 10 | **DXLog.net** | 19,339 | 2.34% |
-| 11 | **MixW** | 16,719 | 2.03% |
-| 12 | **Adif2Cabrillo** | 10,793 | 1.31% |
-| 13 | **AATest** | 9,774 | 1.18% |
-| 14 | **SD (EI5DI)** | 9,300 | 1.13% |
-| 15 | **WA7BNM Web2Cabrillo** | 9,162 | 1.11% |
-| 16 | **CT (K1EA)** | 8,445 | 1.02% |
-| 17 | **LM (DL8WAA)** | 7,028 | 0.85% |
-| 18 | **zlog** | 4,806 | 0.58% |
-| 19 | **TR Log** | 4,659 | 0.56% |
-| 20 | **UR5EQF Log** | 4,633 | 0.56% |
-| 21 | **RUMlogNG** | 4,176 | 0.51% |
-| 22 | **DQR_Log** | 3,374 | 0.41% |
-| 23 | **GenLog** | 2,712 | 0.33% |
-| 24 | **RCKLog** | 2,014 | 0.24% |
-| 25 | **SkookumLogger** | 1,873 | 0.23% |
+| 1 | **N1MM Logger+** | 406,756 | 48.06% |
+| 2 | **N3FJP** | 57,080 | 6.74% |
+| 3 | **Win-Test** | 44,076 | 5.21% |
+| 4 | **WriteLog** | 30,010 | 3.55% |
+| 5 | **CTESTWIN** | 29,104 | 3.44% |
+| 6 | **TR4W** | 26,187 | 3.09% |
+| 7 | **Unknown** | 26,083 | 3.08% |
+| 8 | **UCXLog** | 24,561 | 2.9% |
+| 9 | **QARTest** | 24,076 | 2.84% |
+| 10 | **DXLog.net** | 20,603 | 2.43% |
+| 11 | **MixW** | 16,920 | 2.0% |
+| 12 | **Adif2Cabrillo** | 11,186 | 1.32% |
+| 13 | **AATest** | 9,891 | 1.17% |
+| 14 | **SD (EI5DI)** | 9,379 | 1.11% |
+| 15 | **WA7BNM Web2Cabrillo** | 9,257 | 1.09% |
+| 16 | **CT (K1EA)** | 8,456 | 1.0% |
+| 17 | **LM (DL8WAA)** | 7,113 | 0.84% |
+| 18 | **zlog** | 5,002 | 0.59% |
+| 19 | **UR5EQF Log** | 4,701 | 0.56% |
+| 20 | **TR Log** | 4,671 | 0.55% |
+| 21 | **RUMlogNG** | 4,400 | 0.52% |
+| 22 | **DQR_Log** | 3,449 | 0.41% |
+| 23 | **GenLog** | 2,731 | 0.32% |
+| 24 | **RCKLog** | 2,022 | 0.24% |
+| 25 | **SkookumLogger** | 1,918 | 0.23% |
 
 
 !!! note "Key Takeaways"
-    - **N1MM Logger+** dominates with **48.01%** of all submissions
-    - Top 10 loggers account for **81.4%** of all contest logs
+    - **N1MM Logger+** dominates with **48.06%** of all submissions
+    - Top 10 loggers account for **81.3%** of all contest logs
     - **Every top logger is Windows-only** — macOS and Linux have < 1% combined share
-    - The long tail includes 4737 additional logger families
+    - The long tail includes 5009 additional logger families
 
 
 ---
@@ -68,16 +68,16 @@ How the top 10 loggers' market share has changed over time.
 
 | Logger | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 
 |--------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|
-| N1MM Logger+ | 46.34% | 47.88% | 49.0% | 50.92% | 52.12% | 53.12% | 53.64% | 56.12% | 57.48% | 58.52% | 60.92% | 61.14% | 62.76% | 62.97% | 61.74% | 62.16% | 62.17% | 62.23% | 62.32% | 
-| WriteLog | 15.99% | 13.37% | 10.55% | 9.01% | 8.15% | 6.88% | 6.05% | 4.81% | 4.3% | 3.74% | 3.95% | 3.42% | 2.89% | 2.66% | 2.34% | 2.16% | 1.9% | 1.72% | 1.73% | 
-| Win-Test | 12.55% | 12.2% | 13.02% | 11.93% | 11.39% | 10.92% | 10.63% | 9.55% | 8.84% | 8.15% | 7.21% | 6.37% | 5.2% | 4.71% | 4.1% | 4.11% | 3.64% | 3.25% | 2.88% | 
-| Unknown | 8.16% | 6.6% | 5.47% | 4.52% | 3.91% | 3.76% | 3.54% | 3.34% | 3.04% | 2.8% | 2.61% | 4.72% | 3.62% | 3.34% | 4.07% | 2.81% | 2.7% | 2.96% | 2.75% | 
-| N3FJP | 7.22% | 5.96% | 5.3% | 5.42% | 5.03% | 5.0% | 4.91% | 5.0% | 5.15% | 5.98% | 8.89% | 8.78% | 9.46% | 9.21% | 11.33% | 10.22% | 9.88% | 9.65% | 9.12% | 
-| UCXLog | 4.0% | 4.02% | 4.11% | 4.34% | 4.28% | 4.22% | 4.31% | 4.4% | 4.34% | 4.13% | 3.53% | 3.33% | 3.36% | 3.28% | 3.09% | 3.34% | 3.35% | 3.33% | 3.0% | 
-| TR4W | 3.49% | 6.55% | 7.87% | 8.31% | 7.82% | 7.46% | 6.97% | 6.69% | 6.11% | 5.62% | 4.22% | 3.83% | 3.17% | 2.8% | 1.69% | 2.09% | 2.13% | 2.07% | 2.04% | 
-| QARTest | 1.79% | 2.53% | 3.0% | 3.13% | 3.78% | 3.99% | 4.58% | 4.0% | 3.83% | 3.81% | 3.09% | 2.93% | 3.4% | 3.64% | 3.38% | 3.52% | 3.65% | 3.86% | 3.79% | 
-| CTESTWIN | 0.45% | 0.89% | 1.66% | 2.39% | 3.48% | 4.27% | 4.63% | 5.18% | 5.67% | 5.62% | 4.13% | 3.78% | 3.71% | 4.24% | 4.66% | 4.79% | 4.85% | 4.82% | 4.97% | 
-| DXLog.net | — | — | — | 0.02% | 0.05% | 0.37% | 0.74% | 0.91% | 1.23% | 1.64% | 1.44% | 1.7% | 2.42% | 3.15% | 3.6% | 4.8% | 5.73% | 6.1% | 7.37% | 
+| N1MM Logger+ | 46.34% | 47.88% | 49.0% | 50.92% | 52.12% | 53.12% | 53.64% | 56.12% | 57.48% | 58.52% | 60.92% | 61.12% | 62.75% | 62.95% | 61.72% | 62.16% | 62.17% | 62.22% | 62.18% | 
+| WriteLog | 15.99% | 13.37% | 10.55% | 9.01% | 8.15% | 6.88% | 6.05% | 4.81% | 4.3% | 3.74% | 3.95% | 3.41% | 2.89% | 2.66% | 2.34% | 2.16% | 1.9% | 1.72% | 1.55% | 
+| Win-Test | 12.55% | 12.2% | 13.02% | 11.93% | 11.39% | 10.92% | 10.63% | 9.55% | 8.84% | 8.15% | 7.21% | 6.39% | 5.21% | 4.72% | 4.11% | 4.11% | 3.64% | 3.26% | 2.88% | 
+| Unknown | 8.16% | 6.6% | 5.47% | 4.52% | 3.91% | 3.76% | 3.54% | 3.34% | 3.04% | 2.8% | 2.61% | 4.73% | 3.63% | 3.34% | 4.08% | 2.81% | 2.7% | 2.96% | 3.42% | 
+| N3FJP | 7.22% | 5.96% | 5.3% | 5.42% | 5.03% | 5.0% | 4.91% | 5.0% | 5.15% | 5.98% | 8.89% | 8.77% | 9.46% | 9.2% | 11.33% | 10.22% | 9.88% | 9.65% | 7.8% | 
+| UCXLog | 4.0% | 4.02% | 4.11% | 4.34% | 4.28% | 4.22% | 4.3% | 4.4% | 4.34% | 4.13% | 3.53% | 3.33% | 3.36% | 3.28% | 3.09% | 3.34% | 3.35% | 3.33% | 3.13% | 
+| TR4W | 3.49% | 6.55% | 7.87% | 8.31% | 7.82% | 7.46% | 6.97% | 6.69% | 6.11% | 5.62% | 4.22% | 3.83% | 3.17% | 2.8% | 1.69% | 2.09% | 2.13% | 2.07% | 2.08% | 
+| QARTest | 1.79% | 2.53% | 3.0% | 3.13% | 3.78% | 3.99% | 4.58% | 4.0% | 3.83% | 3.81% | 3.09% | 2.93% | 3.4% | 3.65% | 3.39% | 3.52% | 3.65% | 3.87% | 4.13% | 
+| CTESTWIN | 0.45% | 0.89% | 1.66% | 2.39% | 3.48% | 4.27% | 4.63% | 5.18% | 5.67% | 5.62% | 4.13% | 3.79% | 3.71% | 4.24% | 4.66% | 4.79% | 4.85% | 4.82% | 5.51% | 
+| DXLog.net | — | — | — | 0.02% | 0.05% | 0.37% | 0.74% | 0.91% | 1.23% | 1.64% | 1.44% | 1.7% | 2.42% | 3.15% | 3.6% | 4.8% | 5.73% | 6.1% | 7.32% | 
 
 
 ---
@@ -267,9 +267,9 @@ Which loggers dominate which contests? Some loggers have strong contest-specific
 | Logger | Submissions | Share |
 |--------|------------|-------|
 | N1MM Logger+ | 39,303 | 53.68% |
-| Win-Test | 5,898 | 8.06% |
+| Win-Test | 5,898 | 8.05% |
 | TR4W | 4,819 | 6.58% |
-| CTESTWIN | 3,999 | 5.46% |
+| CTESTWIN | 4,000 | 5.46% |
 | WriteLog | 2,978 | 4.07% |
 | UCXLog | 2,792 | 3.81% |
 | N3FJP | 2,784 | 3.8% |
@@ -317,16 +317,16 @@ Which loggers dominate which contests? Some loggers have strong contest-specific
 
 | Logger | Submissions | Share |
 |--------|------------|-------|
-| N1MM Logger+ | 62,598 | 51.26% |
-| Win-Test | 9,703 | 7.95% |
-| TR4W | 7,440 | 6.09% |
-| WriteLog | 6,429 | 5.26% |
-| CTESTWIN | 6,071 | 4.97% |
-| N3FJP | 4,985 | 4.08% |
-| UCXLog | 4,810 | 3.94% |
-| Unknown | 4,319 | 3.54% |
-| QARTest | 2,993 | 2.45% |
-| DXLog.net | 2,802 | 2.29% |
+| N1MM Logger+ | 66,665 | 51.75% |
+| Win-Test | 9,917 | 7.7% |
+| TR4W | 7,666 | 5.95% |
+| CTESTWIN | 6,568 | 5.1% |
+| WriteLog | 6,528 | 5.07% |
+| N3FJP | 5,257 | 4.08% |
+| UCXLog | 5,046 | 3.92% |
+| Unknown | 4,421 | 3.43% |
+| DXLog.net | 3,358 | 2.61% |
+| QARTest | 3,223 | 2.5% |
 
 ### CQ-WW-CW 05
 
@@ -348,31 +348,31 @@ Which loggers dominate which contests? Some loggers have strong contest-specific
 
 | Logger | Submissions | Share |
 |--------|------------|-------|
-| N1MM Logger+ | 26,144 | 55.8% |
-| MixW | 5,123 | 10.93% |
-| WriteLog | 2,970 | 6.34% |
-| Win-Test | 2,457 | 5.24% |
-| QARTest | 2,215 | 4.73% |
-| CTESTWIN | 1,947 | 4.16% |
-| UCXLog | 1,431 | 3.05% |
-| Unknown | 1,411 | 3.01% |
-| N3FJP | 1,007 | 2.15% |
-| DXLog.net | 765 | 1.63% |
+| N1MM Logger+ | 27,889 | 56.17% |
+| MixW | 5,255 | 10.58% |
+| WriteLog | 3,019 | 6.08% |
+| Win-Test | 2,531 | 5.1% |
+| QARTest | 2,398 | 4.83% |
+| CTESTWIN | 2,155 | 4.34% |
+| UCXLog | 1,515 | 3.05% |
+| Unknown | 1,459 | 2.94% |
+| N3FJP | 1,099 | 2.21% |
+| DXLog.net | 924 | 1.86% |
 
 ### CQ-WW-SSB
 
 | Logger | Submissions | Share |
 |--------|------------|-------|
-| N1MM Logger+ | 67,938 | 51.77% |
-| N3FJP | 10,762 | 8.2% |
-| Win-Test | 9,128 | 6.96% |
-| WriteLog | 6,106 | 4.65% |
-| QARTest | 5,641 | 4.3% |
-| TR4W | 4,820 | 3.67% |
-| UCXLog | 4,810 | 3.67% |
-| Unknown | 4,684 | 3.57% |
-| CTESTWIN | 4,096 | 3.12% |
-| Adif2Cabrillo | 2,714 | 2.07% |
+| N1MM Logger+ | 72,510 | 52.3% |
+| N3FJP | 11,316 | 8.16% |
+| Win-Test | 9,339 | 6.74% |
+| WriteLog | 6,179 | 4.46% |
+| QARTest | 6,030 | 4.35% |
+| UCXLog | 5,059 | 3.65% |
+| TR4W | 4,959 | 3.58% |
+| Unknown | 4,829 | 3.48% |
+| CTESTWIN | 4,443 | 3.2% |
+| DXLog.net | 3,107 | 2.24% |
 
 ### CQ-WW-SSB  2005
 
@@ -423,15 +423,15 @@ Which loggers dominate which contests? Some loggers have strong contest-specific
 
 | Logger | Submissions | Share |
 |--------|------------|-------|
-| N1MM Logger+ | 19,593 | 57.07% |
-| UCXLog | 1,969 | 5.74% |
-| N3FJP | 1,967 | 5.73% |
-| Win-Test | 1,923 | 5.6% |
-| DXLog.net | 1,452 | 4.23% |
-| TR4W | 1,430 | 4.17% |
-| CTESTWIN | 1,371 | 3.99% |
-| QARTest | 1,159 | 3.38% |
-| Unknown | 879 | 2.56% |
+| N1MM Logger+ | 19,613 | 56.97% |
+| UCXLog | 1,969 | 5.72% |
+| N3FJP | 1,967 | 5.71% |
+| Win-Test | 1,948 | 5.66% |
+| DXLog.net | 1,461 | 4.24% |
+| TR4W | 1,431 | 4.16% |
+| CTESTWIN | 1,371 | 3.98% |
+| QARTest | 1,178 | 3.42% |
+| Unknown | 897 | 2.61% |
 | WA7BNM Web2Cabrillo | 684 | 1.99% |
 
 ### TIMES BECAUSE UNABLE TO CATCH ANY SIGNAL. SORRY FOR THE MANY REPEAT
@@ -469,16 +469,16 @@ Which loggers dominate which contests? Some loggers have strong contest-specific
 
 | Logger | Submissions | Share |
 |--------|------------|-------|
-| Unknown | 4,156 | 43.25% |
-| N1MM Logger+ | 3,170 | 32.99% |
-| Adif2Cabrillo | 1,300 | 13.53% |
-| N3FJP | 542 | 5.64% |
-| CTESTWIN | 222 | 2.31% |
-| WriteLog | 117 | 1.22% |
-| UCXLog | 46 | 0.48% |
-| WA7BNM Web2Cabrillo | 19 | 0.2% |
-| MixW | 15 | 0.16% |
-| TR4W | 14 | 0.15% |
+| Unknown | 4,628 | 42.49% |
+| N1MM Logger+ | 3,523 | 32.34% |
+| Adif2Cabrillo | 1,605 | 14.73% |
+| N3FJP | 636 | 5.84% |
+| CTESTWIN | 261 | 2.4% |
+| WriteLog | 121 | 1.11% |
+| UCXLog | 53 | 0.49% |
+| WA7BNM Web2Cabrillo | 19 | 0.17% |
+| TR4W | 16 | 0.15% |
+| MixW | 16 | 0.15% |
 
 
 ---
@@ -492,61 +492,61 @@ Do CW operators prefer different loggers than SSB or RTTY operators?
 
 | Logger | Submissions | Share |
 |--------|------------|-------|
-| N1MM Logger+ | 160,150 | 55.55% |
-| Win-Test | 19,831 | 6.88% |
-| TR4W | 15,355 | 5.33% |
-| N3FJP | 15,262 | 5.29% |
-| CTESTWIN | 14,155 | 4.91% |
-| WriteLog | 12,243 | 4.25% |
-| UCXLog | 10,116 | 3.51% |
-| DXLog.net | 9,332 | 3.24% |
-| Unknown | 7,177 | 2.49% |
-| QARTest | 6,296 | 2.18% |
+| N1MM Logger+ | 164,219 | 55.67% |
+| Win-Test | 20,045 | 6.8% |
+| TR4W | 15,581 | 5.28% |
+| N3FJP | 15,534 | 5.27% |
+| CTESTWIN | 14,653 | 4.97% |
+| WriteLog | 12,342 | 4.18% |
+| UCXLog | 10,352 | 3.51% |
+| DXLog.net | 9,889 | 3.35% |
+| Unknown | 7,279 | 2.47% |
+| QARTest | 6,526 | 2.21% |
 
 ### MIXED
 
 | Logger | Submissions | Share |
 |--------|------------|-------|
-| N1MM Logger+ | 12,711 | 57.61% |
-| N3FJP | 2,473 | 11.21% |
-| Win-Test | 1,308 | 5.93% |
-| DXLog.net | 1,053 | 4.77% |
-| UCXLog | 916 | 4.15% |
-| WriteLog | 830 | 3.76% |
-| CTESTWIN | 673 | 3.05% |
-| TR4W | 560 | 2.54% |
-| Unknown | 438 | 1.99% |
-| QARTest | 402 | 1.82% |
+| N1MM Logger+ | 12,728 | 57.46% |
+| N3FJP | 2,473 | 11.16% |
+| Win-Test | 1,333 | 6.02% |
+| DXLog.net | 1,061 | 4.79% |
+| UCXLog | 916 | 4.14% |
+| WriteLog | 830 | 3.75% |
+| CTESTWIN | 673 | 3.04% |
+| TR4W | 561 | 2.53% |
+| Unknown | 457 | 2.06% |
+| QARTest | 421 | 1.9% |
 
 ### RTTY
 
 | Logger | Submissions | Share |
 |--------|------------|-------|
-| N1MM Logger+ | 59,798 | 56.98% |
-| MixW | 10,482 | 9.99% |
-| WriteLog | 5,875 | 5.6% |
-| QARTest | 4,713 | 4.49% |
-| Win-Test | 4,644 | 4.43% |
-| CTESTWIN | 4,002 | 3.81% |
-| N3FJP | 3,628 | 3.46% |
-| Unknown | 3,606 | 3.44% |
-| UCXLog | 2,983 | 2.84% |
-| DXLog.net | 1,895 | 1.81% |
+| N1MM Logger+ | 61,543 | 57.11% |
+| MixW | 10,614 | 9.85% |
+| WriteLog | 5,924 | 5.5% |
+| QARTest | 4,896 | 4.54% |
+| Win-Test | 4,718 | 4.38% |
+| CTESTWIN | 4,210 | 3.91% |
+| N3FJP | 3,720 | 3.45% |
+| Unknown | 3,654 | 3.39% |
+| UCXLog | 3,067 | 2.85% |
+| DXLog.net | 2,054 | 1.91% |
 
 ### SSB
 
 | Logger | Submissions | Share |
 |--------|------------|-------|
-| N1MM Logger+ | 157,328 | 53.38% |
-| N3FJP | 32,879 | 11.16% |
-| Win-Test | 17,702 | 6.01% |
-| QARTest | 11,832 | 4.01% |
-| WriteLog | 10,400 | 3.53% |
-| UCXLog | 9,891 | 3.36% |
-| TR4W | 9,389 | 3.19% |
-| CTESTWIN | 8,832 | 3.0% |
-| Unknown | 7,910 | 2.68% |
-| DXLog.net | 7,047 | 2.39% |
+| N1MM Logger+ | 161,901 | 53.58% |
+| N3FJP | 33,433 | 11.07% |
+| Win-Test | 17,913 | 5.93% |
+| QARTest | 12,221 | 4.04% |
+| WriteLog | 10,473 | 3.47% |
+| UCXLog | 10,140 | 3.36% |
+| TR4W | 9,528 | 3.15% |
+| CTESTWIN | 9,179 | 3.04% |
+| Unknown | 8,055 | 2.67% |
+| DXLog.net | 7,581 | 2.51% |
 
 
 ---
@@ -558,25 +558,25 @@ Do CW operators prefer different loggers than SSB or RTTY operators?
 
 | Category | Submissions | Share |
 |----------|------------|-------|
-| LOW | 455,810 | 55.81% |
+| LOW | 468,420 | 55.88% |
 | HIGHPU2KMM | 1 | 0.0% |
 | LP | 1 | 0.0% |
 | 50 W | 1 | 0.0% |
 | CW | 1 | 0.0% |
 | NON-ASSISTED | 1 | 0.0% |
-| QRP | 40,579 | 4.97% |
-| HIGH | 320,293 | 39.22% |
+| QRP | 41,766 | 4.98% |
+| HIGH | 328,007 | 39.13% |
 | 150 OR LESS | 1 | 0.0% |
 
 ### Operator Class
 
 | Category | Submissions | Share |
 |----------|------------|-------|
-| MULTI-OP | 39,009 | 4.78% |
-| CHECKLOG | 866 | 0.11% |
+| MULTI-OP | 40,156 | 4.8% |
+| CHECKLOG | 866 | 0.1% |
 | MULTI-ONE | 1 | 0.0% |
 | CHECK LOG | 1 | 0.0% |
-| SINGLE-OP | 775,541 | 95.11% |
+| SINGLE-OP | 795,906 | 95.1% |
 | DU9SS | 1 | 0.0% |
 | CLASSIC OPERATOR (CLASSIC) | 1 | 0.0% |
 
@@ -584,8 +584,8 @@ Do CW operators prefer different loggers than SSB or RTTY operators?
 
 | Category | Submissions | Share |
 |----------|------------|-------|
-| NON-ASSISTED | 465,765 | 57.31% |
-| ASSISTED | 346,471 | 42.63% |
+| NON-ASSISTED | 476,225 | 57.12% |
+| ASSISTED | 357,123 | 42.83% |
 | NO | 118 | 0.01% |
 | NON ASSISTED | 65 | 0.01% |
 | YES | 39 | 0.0% |
@@ -594,13 +594,13 @@ Do CW operators prefer different loggers than SSB or RTTY operators?
 | UNASSISTED | 32 | 0.0% |
 | NO ASSISTED | 9 | 0.0% |
 | NA | 4 | 0.0% |
-| 0 | 4 | 0.0% |
 | NO-ASSISTED | 4 | 0.0% |
+| 0 | 4 | 0.0% |
 | ASSITED | 4 | 0.0% |
 | NON ASISTED | 4 | 0.0% |
 | ASISSTED | 3 | 0.0% |
-| - | 3 | 0.0% |
 | Y | 3 | 0.0% |
+| - | 3 | 0.0% |
 | NOT-ASSISTED | 3 | 0.0% |
 | NOT ASSISTED | 3 | 0.0% |
 | NONASSISTED | 3 | 0.0% |
