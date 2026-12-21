@@ -25,10 +25,10 @@ For technical details on the model and methodology, see
 [ionis-ai.com](https://ionis-ai.com/).
 
 ![SFI](https://img.shields.io/badge/SFI_82-Moderate-ffea00?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_2.33-Quiet-teal?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_1.33-Quiet-teal?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
 
-*Updated 15:02 UTC · NOAA SWPC*
+*Updated 18:01 UTC · NOAA SWPC*
 
 ---
 
@@ -60,16 +60,16 @@ For technical details on the model and methodology, see
     The predictions represent a typical path — your actual results will vary with
     your antenna and power, but the path is either open or it isn't.
 
-*IONIS predictions from KI7MT (DN13) for the current solar conditions (SFI 82, Kp 2.33).*
+*IONIS predictions from KI7MT (DN13) for the current solar conditions (SFI 82, Kp 1.33).*
 
 | Destination | 10m | 12m | 15m | 17m | 20m | 30m | 40m | 60m | 80m | 160m |
 |-------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Europe (JN48) | CW | CW | CW | CW | CW | CW | CW | CW | CW | FT8 |
-| Japan (PM95) | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR |
-| S. America (GG87) | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR |
-| Africa (KG33) | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR |
-| Oceania (QF56) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR |
-| Caribbean (FK68) | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR | WSPR | WSPR | WSPR |
+| Europe (JN48) | CW | CW | CW | CW | CW | CW | CW | CW | CW | CW |
+| Japan (PM95) | WSPR | WSPR | WSPR | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
+| S. America (GG87) | CW | CW | CW | CW | CW | FT8 | — | — | — | — |
+| Africa (KG33) | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR | WSPR | WSPR | WSPR |
+| Oceania (QF56) | CW | CW | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
+| Caribbean (FK68) | CW | CW | CW | FT8 | FT8 | FT8 | — | — | — | — |
 
 *Mode thresholds: SSB &ge; +3 dB, RTTY &ge; -5 dB, CW &ge; -15 dB, FT8 &ge; -21 dB, WSPR &ge; -28 dB.
 Predictions update every 3 hours with current solar conditions.*
@@ -83,15 +83,15 @@ RBN archives lag ~24 hours; zeroes indicate no data in the window, not band clos
 
 | Band | WSPR Spots | RBN Spots | PSKR Spots | Peak SNR | Status |
 |------|-----------|-----------|------------|----------|--------|
-| 10m | 8,067 | 0 | 0 | +44 dB | Open |
-| 12m | 8,383 | 0 | 0 | +44 dB | Open |
-| 15m | 59,489 | 0 | 0 | +44 dB | Strong |
-| 17m | 78,494 | 0 | 0 | +43 dB | Strong |
-| 20m | 418,331 | 0 | 0 | +44 dB | Strong |
-| 30m | 171,294 | 0 | 0 | +44 dB | Strong |
-| 40m | 415,587 | 0 | 0 | +44 dB | Strong |
-| 80m | 121,047 | 0 | 0 | +44 dB | Strong |
-| 160m | 29,709 | 0 | 0 | +42 dB | Open |
+| 10m | 3,560 | 486 | 0 | +44 dB | Open |
+| 12m | 5,071 | 118 | 0 | +44 dB | Open |
+| 15m | 30,162 | 1,628 | 0 | +49 dB | Open |
+| 17m | 34,542 | 2,475 | 0 | +50 dB | Open |
+| 20m | 182,919 | 24,030 | 0 | +76 dB | Strong |
+| 30m | 68,641 | 4,442 | 0 | +55 dB | Strong |
+| 40m | 168,984 | 22,282 | 0 | +77 dB | Strong |
+| 80m | 61,633 | 25,662 | 0 | +60 dB | Strong |
+| 160m | 16,424 | 5,130 | 0 | +53 dB | Open |
 
 ---
 
@@ -100,7 +100,7 @@ RBN archives lag ~24 hours; zeroes indicate no data in the window, not band clos
 | Source | Latest Date | Total Rows | Status |
 |--------|------------|------------|--------|
 | WSPR | 2026-09-22 | 12.68B | 89 days behind |
-| RBN | 2026-09-21 | 2.38B | 89 days behind |
+| RBN | 2026-09-21 | 2.38B | 90 days behind |
 | PSK Reporter | 2026-09-22 | 7.13B | 90 days behind |
 | Contest | Archive | 384.4M | Static |
 | Solar | 2026-09-22 | 78,338 | 90 days behind |
