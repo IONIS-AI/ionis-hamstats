@@ -18,10 +18,10 @@ beacons, below the contest-grade SSB ceiling.
 | Metric | Value |
 |--------|-------|
 | **Total Rows (`rbn.bronze`)** | 2.39B |
-| **Date Range** | 2009-02-21 to 2026-12-23 |
+| **Date Range** | 2009-02-21 to 2026-12-24 |
 | **Daily Spot Rate (recent)** | ~2M spots/day |
 | **Unique Transmitter Callsigns** | 2.2M |
-| **Unique Receiver Callsigns (skimmers)** | 3,281 |
+| **Unique Receiver Callsigns (skimmers)** | 3,283 |
 | **Unique Grid Pairs** | 960K |
 | **Modes** | CW, RTTY, PSK31 |
 
@@ -32,10 +32,10 @@ beacons, below the contest-grade SSB ceiling.
 | Band | Spots | Pct of Total |
 |------|-------|-------------|
 | 160m | 99.5M | 4.16% |
-| 80m | 299.8M | 12.54% |
-| 40m | 711.1M | 29.74% |
+| 80m | 299.9M | 12.54% |
+| 40m | 711.3M | 29.74% |
 | 30m | 117.2M | 4.9% |
-| 20m | 738.9M | 30.9% |
+| 20m | 739.0M | 30.9% |
 | 17m | 62.8M | 2.62% |
 | 15m | 223.1M | 9.33% |
 | 12m | 16.4M | 0.69% |
