@@ -10,7 +10,7 @@ propagation floor — not just open for high-power voice, but open enough to
 carry a minimum-power digital signal. This makes it the most sensitive
 propagation measurement in the dataset.
 
-**13.35B spots. 18 years. One of the largest amateur radio propagation
+**13.36B spots. 18 years. One of the largest amateur radio propagation
 datasets of its kind.**
 
 ---
@@ -19,11 +19,11 @@ datasets of its kind.**
 
 | Metric | Value |
 |--------|-------|
-| **Total Rows (`wspr.bronze`)** | 13.35B |
-| **Date Range** | 2008-03-11 to 2026-12-25 |
+| **Total Rows (`wspr.bronze`)** | 13.36B |
+| **Date Range** | 2008-03-11 to 2026-12-26 |
 | **Daily Spot Rate (recent)** | ~7M spots/day |
 | **Unique Transmitter Callsigns** | 4.9M |
-| **Unique Receiver Callsigns** | 105,204 |
+| **Unique Receiver Callsigns** | 105,248 |
 | **Unique Grid Pairs** | 8.3M |
 | **Bands Covered** | 160m–10m (10 HF bands) |
 
@@ -33,16 +33,16 @@ datasets of its kind.**
 
 | Band | ADIF ID | Spots | Pct of Total |
 |------|---------|-------|-------------|
-| 160m | 102 | 222.8M | 1.67% |
+| 160m | 102 | 223.0M | 1.67% |
 | 80m | 103 | 1.01B | 7.54% |
-| 60m | 104 | 152.3M | 1.14% |
+| 60m | 104 | 152.4M | 1.14% |
 | 40m | 105 | 4.25B | 31.84% |
 | 30m | 106 | 2.21B | 16.55% |
 | 20m | 107 | 3.65B | 27.34% |
-| 17m | 108 | 522.5M | 3.91% |
-| 15m | 109 | 505.3M | 3.78% |
-| 12m | 110 | 149.6M | 1.12% |
-| 10m | 111 | 385.0M | 2.88% |
+| 17m | 108 | 522.6M | 3.91% |
+| 15m | 109 | 505.5M | 3.78% |
+| 12m | 110 | 149.7M | 1.12% |
+| 10m | 111 | 385.1M | 2.88% |
 
 *Band IDs are ADIF standard. Band assignment uses frequency-to-band lookup
 (single source of truth in `bands.GetBand()`). Fixed as of v2.1.0 re-ingest
