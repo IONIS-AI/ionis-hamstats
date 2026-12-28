@@ -6,10 +6,10 @@ description: >-
 
 # Contest Participation Trends
 
-Year-over-year participation data from **820,356**
+Year-over-year participation data from **825,646**
 Cabrillo log submissions across major HF contests, 2008–2025.
 
-*Updated 03:02 UTC 2026-12-28*
+*Updated 06:02 UTC 2026-12-28*
 
 ---
 
@@ -360,6 +360,7 @@ Cabrillo log submissions across major HF contests, 2008–2025.
 | 2023 | 5,381 | 1,843 | 3,252 | 286 | 269 |
 | 2024 | 4,961 | 1,594 | 3,081 | 286 | 247 |
 | 2025 | 4,895 | 1,572 | 3,068 | 255 | 267 |
+| 2026 | 5,290 | 1,775 | 3,240 | 275 | 219 |
 
 ### TIMES BECAUSE UNABLE TO CATCH ANY SIGNAL. SORRY FOR THE MANY REPEAT
 
