@@ -11,7 +11,7 @@ Analysis of **5063** logging software families extracted from
 **851,683** Cabrillo log submissions
 across 15 major HF contests, 2005–2025.
 
-*Updated 21:02 UTC 2026-12-28*
+*Updated 00:00 UTC 2026-12-29*
 
 !!! info "Data Source"
     Every Cabrillo log file contains a `CREATED-BY:` header identifying the logging software.
