@@ -20,10 +20,10 @@ datasets of its kind.**
 | Metric | Value |
 |--------|-------|
 | **Total Rows (`wspr.bronze`)** | 13.37B |
-| **Date Range** | 2008-03-11 to 2026-12-28 |
+| **Date Range** | 2008-03-11 to 2026-12-29 |
 | **Daily Spot Rate (recent)** | ~7M spots/day |
 | **Unique Transmitter Callsigns** | 4.9M |
-| **Unique Receiver Callsigns** | 105,313 |
+| **Unique Receiver Callsigns** | 105,333 |
 | **Unique Grid Pairs** | 8.3M |
 | **Bands Covered** | 160m–10m (10 HF bands) |
 
@@ -33,15 +33,15 @@ datasets of its kind.**
 
 | Band | ADIF ID | Spots | Pct of Total |
 |------|---------|-------|-------------|
-| 160m | 102 | 223.3M | 1.67% |
+| 160m | 102 | 223.5M | 1.67% |
 | 80m | 103 | 1.01B | 7.55% |
-| 60m | 104 | 152.6M | 1.14% |
+| 60m | 104 | 152.7M | 1.14% |
 | 40m | 105 | 4.26B | 31.85% |
 | 30m | 106 | 2.21B | 16.54% |
-| 20m | 107 | 3.65B | 27.34% |
-| 17m | 108 | 523.0M | 3.91% |
-| 15m | 109 | 505.8M | 3.78% |
-| 12m | 110 | 149.7M | 1.12% |
+| 20m | 107 | 3.66B | 27.34% |
+| 17m | 108 | 523.2M | 3.91% |
+| 15m | 109 | 506.0M | 3.78% |
+| 12m | 110 | 149.8M | 1.12% |
 | 10m | 111 | 385.2M | 2.88% |
 
 *Band IDs are ADIF standard. Band assignment uses frequency-to-band lookup
