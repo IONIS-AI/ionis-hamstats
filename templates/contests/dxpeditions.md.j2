@@ -1,8 +1,7 @@
 ---
 description: >-
-  Active and upcoming DXpeditions with IONIS propagation predictions. Band-by-band
-  mode verdicts for each destination based on current solar conditions and
-  neural network inference.
+  Active and upcoming DXpeditions, with experimental IONIS model predictions by band
+  for each destination under current solar conditions.
 ---
 
 # DXpeditions
@@ -48,7 +47,7 @@ description: >-
 {% endif %}
 
 {% if dxpedition_predictions and dx.callsign in dxpedition_predictions %}
-**IONIS: KI7MT (DN13) to {{ dx.entity }} ({{ dx.grid }}) — SFI {{ sfi }}, Kp {{ kp }}**
+**Experimental IONIS prediction: KI7MT (DN13) to {{ dx.entity }} ({{ dx.grid }}) — SFI {{ sfi }}, Kp {{ kp }}**
 
 |{% for b in prediction_bands %} {{ b }} |{% endfor %}
 
@@ -75,6 +74,8 @@ description: >-
 {% endfor %}
 
 ---
+
+{% include "_prediction_note.md.j2" %}
 
 *DXpeditions are curated from public announcements. Predictions use IONIS
 V22-gamma with current solar conditions — actual DXpedition conditions may

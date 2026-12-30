@@ -1,21 +1,22 @@
 ---
 description: >-
   About Ham Stats and the IONIS project. Live HF propagation reports from measured
-  amateur radio observations. Open source, self-hosted, powered by physics-constrained
-  neural networks. Built by KI7MT.
+  amateur radio observations. Open source and self-hosted, with experimental model
+  predictions. Built by KI7MT.
 ---
 
 # About Ham Stats
 
 Ham Stats is a product of the [IONIS Project](https://github.com/IONIS-AI) —
 the Ionospheric Neural Inference System. It publishes propagation reports
-generated from measured amateur radio observations, not modeled predictions.
+generated from measured amateur radio observations. The prediction tables are the exception:
+they come from a model and are experimental.
 
 ---
 
 ## What This Is
 
-Every number on this site comes from a query against a ClickHouse database
+Apart from the prediction tables, every number on this site comes from a query against a ClickHouse database
 containing 14+ billion amateur radio propagation spots. The database runs on
 a self-hosted Threadripper 9975WX (32 cores, 128 GB DDR5, RTX PRO 6000 96 GB)
 with 3.7 TB of NVMe storage for ClickHouse data. No cloud services. No
@@ -40,7 +41,9 @@ joined to every spot at 3-hour resolution.
 ## The IONIS Project
 
 IONIS (Ionospheric Neural Inference System) is a PyTorch model trained on
-this dataset to predict HF SNR from geographic and solar features. Ham Stats
+signatures, or summaries, built from part of this data. It predicts HF SNR from geographic
+and solar features. The current version, V22-gamma, has not shown useful skill on independent data
+([results](https://github.com/IONIS-AI/ionis-training/issues/5)). Ham Stats
 is the public-facing reporting layer built on top of the same data pipeline
 that feeds IONIS training.
 

@@ -1,8 +1,7 @@
 site_name: Ham Stats — HF Propagation from Real Data
 site_description: >-
-  Live HF band conditions and propagation predictions from 14 billion amateur radio
-  observations. Real-time solar flux, Kp index, storm impact, and band-by-band
-  activity from WSPR, RBN, PSK Reporter, and contest logs. Powered by IONIS.
+  Live HF band conditions from measured amateur radio observations. Real-time solar flux, Kp index, storm impact, and band-by-band
+  activity from WSPR, RBN, PSK Reporter, and contest logs. From the IONIS project.
 site_author: Greg Beam, KI7MT
 site_url: https://ham-stats.com/
 repo_url: https://github.com/IONIS-AI/ionis-hamstats
@@ -62,7 +61,7 @@ extra:
       name: IONIS Documentation
   generator: false
 
-copyright: "&copy; 2026 KI7MT — Powered by IONIS"
+copyright: "&copy; 2026 KI7MT — an IONIS project site"
 
 nav:
   - Home: index.md
