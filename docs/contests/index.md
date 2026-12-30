@@ -1,17 +1,16 @@
 ---
 description: >-
-  Amateur radio contest calendar with IONIS propagation predictions. Upcoming CQ WW,
-  CQ WPX, ARRL DX, and more with predicted band conditions and mode-specific
-  verdicts for each contest weekend.
+  Amateur radio contest calendar: upcoming CQ WW, CQ WPX, ARRL DX, and more, with
+  experimental IONIS model predictions for each contest weekend.
 ---
 
 # Contest Calendar
 
 ![SFI](https://img.shields.io/badge/SFI_111-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_3.33-Unsettled-ffea00?style=flat-square)
-![Conditions](https://img.shields.io/badge/Conditions-Unsettled-ffea00?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_4.0-Active-orange?style=flat-square)
+![Conditions](https://img.shields.io/badge/Conditions-Unsettled_+_Radio_Blackout-orange?style=flat-square)
 
-*Updated 12:02 UTC 2026-12-30*
+*Updated 15:02 UTC 2026-12-30*
 
 ---
 
@@ -88,6 +87,13 @@ plus Python date math produces a calendar that stays current without manual upda
 Some contests start Friday evening (CQ 160m, ARRL 160m). Durations range
 from 24 hours (IARU, SAC, Oceania) to 48 hours (CQ WW, WPX).
 
-Predictions use IONIS V22-gamma — a physics-constrained neural network trained
-on 14 billion real propagation observations. They reflect current solar
-conditions and update every 3 hours.
+Predictions reflect current solar conditions, not those of the contest weekend, and
+update every 3 hours.
+
+!!! warning "Experimental predictions"
+
+    These come from a model, IONIS V22-gamma, which **has not shown useful skill on independent data**: on
+    8.4 million PSK Reporter paths it was never trained on, its correlation with the observed signal was +0.021
+    (1 is perfect, 0 is no skill). For what is actually being heard, use the
+    [band activity](/#band-activity-last-24-hours) table. A new model, V28, is in preparation and has not been
+    trained yet. [Full results](https://github.com/IONIS-AI/ionis-training/issues/5).

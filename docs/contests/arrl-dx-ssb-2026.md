@@ -1,7 +1,7 @@
 # ARRL International DX Contest — SSB
 
 ![SFI](https://img.shields.io/badge/SFI_111-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_3.33-Unsettled-ffea00?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_4.0-Active-orange?style=flat-square)
 
 **SSB · ARRL · March 07–07, 2026**
 
@@ -167,7 +167,6 @@ from the analysis window — download it to run the notebook locally or explore 
 
 ---
 
-*Analysis powered by [IONIS](https://github.com/IONIS-AI) — 14 billion propagation observations,
-80 MCP tools, and a neural network that learned HF physics from the data.*
+*Analysis from measured observations collected by the [IONIS](https://github.com/IONIS-AI) project.*
 
 [← Back to Contest Calendar](index.md)
