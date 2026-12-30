@@ -4,31 +4,33 @@
 
 ## What Is This?
 
-A static site built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) that publishes HF band conditions, solar impact analysis, and propagation reports. Every number comes from measured amateur radio observations — not models, not opinions.
+A static site built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) that publishes HF band conditions, solar impact analysis, and propagation reports. The band, solar and source figures come from measured amateur radio observations. The prediction tables come from a model and are experimental (see below).
 
-The site is auto-generated every 3 hours from a ClickHouse database containing **14+ billion** propagation observations across four independent networks:
+The site is generated every 3 hours from observations collected from four independent networks (raw rows, 19 December 2026):
 
 | Source | Volume | What It Measures |
 |--------|--------|-----------------|
-| **WSPR** | 10.9B spots (2008–present) | SNR floor at minimum power (~200 mW) |
-| **Reverse Beacon Network** | 2.25B spots (2009–present) | CW/RTTY measured signals |
-| **PSK Reporter** | 26M spots/day (live, Feb 2026+) | FT8/digital operational contacts |
-| **Contest Logs** | 234M QSOs (2005–present) | SSB/RTTY ceiling at contest power |
+| **WSPR** | 13.3B spots (2008–present) | SNR floor at minimum power (~200 mW) |
+| **Reverse Beacon Network** | 2.39B spots (2009–present) | CW/RTTY measured signals |
+| **PSK Reporter** | 10.2B rows (Feb 2026+) | FT8/digital operational contacts |
+| **Contest Logs** | 398M QSOs (2005–present) | SSB/RTTY ceiling at contest power |
 
 Solar indices (SFI, Kp, SSN) are joined at 3-hour resolution so every measurement has its solar context.
 
 ## Publish Pipeline
 
-The site is fully automated via `publish.py` — a Jinja2 template engine that queries ClickHouse, renders markdown, and pushes to GitHub where Actions deploys via `mkdocs gh-deploy`.
+The site is fully automated via `publish.py` — a Jinja2 template engine that renders markdown and pushes to GitHub, where Actions deploys via `mkdocs gh-deploy`. `refresh.py` first copies the aggregated results from ClickHouse into a PostgreSQL serving layer, so publishing doesn't re-read the raw data.
 
 ```
-ClickHouse (13B+ spots)
+ClickHouse
     ↓
-queries/*.sql (15 SQL files)
+refresh.py + queries/*.sql (24 SQL files; hourly, daily and weekly groups)
+    ↓
+PostgreSQL serving layer
     ↓
 publish.py → Jinja2 render
     ↓
-templates/**/*.md.j2 (16 templates → 24 pages)
+templates/**/*.md.j2 (20 templates)
     ↓
 docs/*.md (generated output)
     ↓
@@ -42,18 +44,19 @@ python publish.py              # render only (preview)
 python publish.py --push       # render + commit + push
 python publish.py --build      # render + mkdocs build (local preview)
 python publish.py --dry-run    # list what would change
-python publish.py --host X     # custom ClickHouse host (default: 192.168.1.90)
+python publish.py --from-clickhouse --host <clickhouse-host>   # skip the serving layer
 ```
 
-**Cron (9975WX):**
-
-```
-0 */3 * * * .venv/bin/python publish.py --push 2>&1 | logger -t hamstats-publish
-```
+**Schedule:** systemd timers in [`systemd/`](systemd/) publish every 3 hours and refresh the serving layer hourly, daily and weekly.
 
 ## IONIS V22-gamma Predictions
 
-The homepage includes a live prediction table from the IONIS V22-gamma model with PhysicsOverrideLayer (IonisGate, 205K params). For each publish cycle, the model predicts SNR from KI7MT (DN13) to six representative contest destinations across four bands, using the current SFI and Kp from `wspr.live_conditions`.
+> **Experimental.** V22-gamma does not generalise to independent data: on 8,366,893 PSK Reporter paths it was never trained
+> on, its correlation with the observed SNR is +0.021 (+0.459 on a split of its own training sources). Treat its predictions as
+> experimental. The next model, V28-Spectre, has not been trained yet. Details:
+> [ionis-training](https://github.com/IONIS-AI/ionis-training).
+
+The homepage includes a live prediction table from the IONIS V22-gamma model with PhysicsOverrideLayer (IonisGate, 205K params). For each publish cycle, the model predicts SNR from KI7MT (DN13) to six representative contest destinations across six bands, using the current SFI and Kp from `wspr.live_conditions`.
 
 Predicted SNR is classified into the best decodable mode:
 
@@ -66,23 +69,24 @@ Predicted SNR is classified into the best decodable mode:
 | WSPR | >= -28 dB |
 | Closed | < -28 dB |
 
-The model loads from [ionis-validate](https://github.com/IONIS-AI/ionis-validate) — 24 inferences per cycle, under 1 second on CPU.
+The model loads from [ionis-validate](https://github.com/IONIS-AI/ionis-validate) and runs on CPU.
 
 ## Project Structure
 
 ```
 ionis-hamstats/
-├── publish.py              # Main script: query → render → push
+├── refresh.py              # ClickHouse aggregates → PostgreSQL serving layer
+├── publish.py              # Main script: render → push
 ├── requirements.txt        # mkdocs-material, clickhouse-connect, Jinja2
 ├── mkdocs.yml              # MkDocs Material configuration
-├── queries/                # SQL files (15), one per logical query
+├── queries/                # SQL files (24), one per logical query
 │   ├── solar_current.sql
 │   ├── bronze_status.sql
 │   ├── band_activity_24h.sql
 │   ├── sfi_trend_7d.sql
 │   ├── kp_trend_7d.sql
 │   └── ...
-├── templates/              # Jinja2 source templates (16 → 24 pages)
+├── templates/              # Jinja2 source templates (20)
 │   ├── index.md.j2
 │   ├── bands/
 │   │   ├── index.md.j2
@@ -122,7 +126,7 @@ Open `http://localhost:8000` to preview. Requires ClickHouse access for live dat
 
 ## Part of the IONIS Project
 
-Ham Stats is a product of [IONIS-AI](https://github.com/IONIS-AI) — the Ionospheric Neural Inference System. The model and data documentation live at [ionis-docs](https://github.com/IONIS-AI/ionis-docs). User-facing tools (CLI, dashboards) live at [ionis-tools](https://github.com/IONIS-AI/ionis-tools).
+Ham Stats is a product of [IONIS-AI](https://github.com/IONIS-AI) — the Ionospheric Neural Inference System. The model and data documentation live at [ionis-docs](https://github.com/IONIS-AI/ionis-docs).
 
 ## License
 
