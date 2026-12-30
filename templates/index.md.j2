@@ -1,26 +1,26 @@
 ---
 description: >-
-  Live HF band conditions and IONIS propagation predictions updated every 3 hours.
-  Current solar flux, Kp index, band activity from WSPR, RBN, and PSK Reporter,
-  and AI-powered predictions for 6 global destinations.
+  Live HF band activity and solar conditions, updated every 3 hours from real
+  observations: WSPR, RBN and PSK Reporter spots, solar flux and Kp index, with
+  experimental model predictions for 6 global destinations.
 ---
 
 # Ham Stats
 
-**HF propagation predictions trained on 14 billion real observations — not theory, not opinions.**
+**Live HF band activity and solar conditions, from real observations.**
 
 Ham Stats provides live HF propagation intelligence for amateur radio operators.
-Everything on this site is derived from measured radio observations — WSPR beacons,
+The band, solar and source pages come from measured radio observations — WSPR beacons,
 Reverse Beacon Network skimmers, PSK Reporter reception reports, and contest
-QSOs — combined with real-time solar conditions from NOAA.
+QSOs — combined with real-time solar conditions from NOAA. The prediction tables
+come from a model and are experimental.
 
-- **Predictions** — Which bands and modes can reach your target right now
 - **Band Activity** — What's actually being heard across the HF spectrum
 - **Solar Conditions** — Current SFI, Kp, and their impact on propagation
 - **Historical Data** — Band-by-band trends, contest schedules, and DXpedition tracking
+- **Predictions (experimental)** — What the IONIS model expects for six destinations
 
-The predictions are powered by [IONIS](https://ionis-ai.com/) — a physics-constrained
-neural network trained on one of the largest curated amateur radio propagation datasets we are aware of.
+The predictions come from [IONIS](https://ionis-ai.com/), a physics-constrained neural network.
 For technical details on the model and methodology, see
 [ionis-ai.com](https://ionis-ai.com/).
 
@@ -37,13 +37,14 @@ For technical details on the model and methodology, see
 ---
 
 {% if predictions %}
-## What Can You Work Right Now?
+## Model Predictions (Experimental)
+
+{% include "_prediction_note.md.j2" %}
 
 ??? info "How do these predictions work?"
 
-    IONIS predicts the **ionospheric SNR floor** for a given path — it has no concept
-    of your station, antenna, power, or receiver. It answers one question:
-    *"Can the ionosphere support this path right now, and how much signal can it carry?"*
+    IONIS estimates the signal-to-noise ratio (SNR) for a given path — it has no concept
+    of your station, antenna, power, or receiver.
 
     The model considers five things:
 
@@ -57,13 +58,10 @@ For technical details on the model and methodology, see
     matched against the minimum decode thresholds for each mode — SSB needs a
     strong signal (+3 dB), while WSPR can pull signals out of the noise floor (-28 dB).
 
-    The model was trained on 14+ billion observations across thousands of stations
-    with varying power levels and antennas. Because TX power is not a model input,
-    these station differences become noise that the model averages over — what it
-    learned is the ionosphere itself, not any particular operator's setup.
-
-    The predictions represent a typical path — your actual results will vary with
-    your antenna and power, but the path is either open or it isn't.
+    The model was trained on about 38.7 million signature rows, which are summaries of
+    WSPR, contest and DXpedition observations. They hold only signals that were heard, so
+    the model learned how strong a path is when it is heard, not whether it is open.
+    Station power and antennas are not model inputs, so your results will vary with yours.
 
 *IONIS predictions from KI7MT (DN13) for the current solar conditions (SFI {{ sfi | default('—') }}, Kp {{ kp | default('—') }}).*
 
