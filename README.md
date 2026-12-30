@@ -56,7 +56,7 @@ python publish.py --from-clickhouse --host <clickhouse-host>   # skip the servin
 > experimental. The next model, V28-Spectre, has not been trained yet. Details:
 > [ionis-training](https://github.com/IONIS-AI/ionis-training).
 
-The homepage includes a live prediction table from the IONIS V22-gamma model with PhysicsOverrideLayer (IonisGate, 205K params). For each publish cycle, the model predicts SNR from KI7MT (DN13) to six representative contest destinations across six bands, using the current SFI and Kp from `wspr.live_conditions`.
+The homepage includes a live prediction table from the IONIS V22-gamma model with PhysicsOverrideLayer (IonisGate, 205K params). For each publish cycle, the model predicts SNR from KI7MT (DN13) to six representative contest destinations across ten bands, using the current SFI and Kp from `wspr.live_conditions`.
 
 Predicted SNR is classified into the best decodable mode:
 
