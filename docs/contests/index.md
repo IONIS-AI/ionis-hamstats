@@ -7,10 +7,10 @@ description: >-
 # Contest Calendar
 
 ![SFI](https://img.shields.io/badge/SFI_111-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_2.33-Quiet-teal?style=flat-square)
-![Conditions](https://img.shields.io/badge/Conditions-Quiet_+_Radio_Blackout-teal?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_3.67-Unsettled-ffea00?style=flat-square)
+![Conditions](https://img.shields.io/badge/Conditions-Unsettled-ffea00?style=flat-square)
 
-*Updated 12:02 UTC 2026-12-31*
+*Updated 15:02 UTC 2026-12-31*
 
 ---
 
@@ -30,14 +30,14 @@ description: >-
 
 *Top Band CW — 160m only, Friday evening start*
 
-**Experimental IONIS predictions from KI7MT (DN13) — current conditions (SFI 111, Kp 2.33)**
+**Experimental IONIS predictions from KI7MT (DN13) — current conditions (SFI 111, Kp 3.67)**
 
 | Destination | 160m | 
 |-------------|-----|
 | Europe (JN48) | FT8 | 
 | Japan (PM95) | WSPR | 
-| S. America (GG87) | FT8 | 
-| Africa (KG33) | FT8 | 
+| S. America (GG87) | WSPR | 
+| Africa (KG33) | WSPR | 
 | Oceania (QF56) | WSPR | 
 | Caribbean (FK68) | WSPR | 
 
