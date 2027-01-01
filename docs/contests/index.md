@@ -7,10 +7,10 @@ description: >-
 # Contest Calendar
 
 ![SFI](https://img.shields.io/badge/SFI_113-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_2.0-Quiet-teal?style=flat-square)
-![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_3.33-Unsettled-ffea00?style=flat-square)
+![Conditions](https://img.shields.io/badge/Conditions-Unsettled-ffea00?style=flat-square)
 
-*Updated 18:02 UTC 2027-01-01*
+*Updated 21:02 UTC 2027-01-01*
 
 ---
 
@@ -30,7 +30,7 @@ description: >-
 
 *Top Band CW — 160m only, Friday evening start*
 
-**Experimental IONIS predictions from KI7MT (DN13) — current conditions (SFI 113, Kp 2.0)**
+**Experimental IONIS predictions from KI7MT (DN13) — current conditions (SFI 113, Kp 3.33)**
 
 | Destination | 160m | 
 |-------------|-----|
@@ -38,7 +38,7 @@ description: >-
 | Japan (PM95) | FT8 | 
 | S. America (GG87) | — | 
 | Africa (KG33) | WSPR | 
-| Oceania (QF56) | FT8 | 
+| Oceania (QF56) | — | 
 | Caribbean (FK68) | — | 
 
 ---
