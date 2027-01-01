@@ -7,11 +7,11 @@ description: >-
 
 # Solar Reports
 
-![SFI](https://img.shields.io/badge/SFI_111-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_3.67-Unsettled-ffea00?style=flat-square)
+![SFI](https://img.shields.io/badge/SFI_113-Moderate-2ea043?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_3.0-Unsettled-ffea00?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Unsettled-ffea00?style=flat-square)
 
-*Updated 15:02 UTC 2026-12-31 · NOAA SWPC*
+*Updated 00:02 UTC 2027-01-01 · NOAA SWPC*
 
 Solar conditions directly affect HF propagation. These reports correlate real
 solar indices with measured spot data — not theoretical models. Every solar
@@ -35,7 +35,7 @@ resolution.
 
 | Metric | Value | Updated |
 |--------|-------|---------|
-| **SFI** | 111 | 2026-12-31 |
-| **Kp** | 3.67 | 2026-12-31 |
+| **SFI** | 113 | 2027-01-01 |
+| **Kp** | 3.0 | 2027-01-01 |
 
 *Updated every 3 hours from NOAA SWPC.*
