@@ -28,7 +28,7 @@ For technical details on the model and methodology, see
 ![Kp](https://img.shields.io/badge/Kp_2.0-Quiet-teal?style=flat-square)
 ![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
 
-*Updated 15:02 UTC · NOAA SWPC*
+*Updated 18:02 UTC · NOAA SWPC*
 
 ---
 
@@ -68,11 +68,11 @@ For technical details on the model and methodology, see
 | Destination | 10m | 12m | 15m | 17m | 20m | 30m | 40m | 60m | 80m | 160m |
 |-------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Europe (JN48) | CW | CW | CW | CW | CW | CW | CW | CW | CW | CW |
-| Japan (PM95) | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR |
-| S. America (GG87) | CW | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
-| Africa (KG33) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR |
-| Oceania (QF56) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR |
-| Caribbean (FK68) | CW | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR | WSPR |
+| Japan (PM95) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
+| S. America (GG87) | CW | CW | CW | CW | CW | CW | — | — | — | — |
+| Africa (KG33) | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | WSPR | WSPR |
+| Oceania (QF56) | CW | CW | CW | CW | CW | FT8 | FT8 | FT8 | FT8 | FT8 |
+| Caribbean (FK68) | CW | CW | CW | CW | FT8 | FT8 | — | — | — | — |
 
 *Mode thresholds: SSB &ge; +3 dB, RTTY &ge; -5 dB, CW &ge; -15 dB, FT8 &ge; -21 dB, WSPR &ge; -28 dB.
 Predictions update every 3 hours with current solar conditions.*
@@ -86,15 +86,15 @@ RBN archives lag ~24 hours; zeroes indicate no data in the window, not band clos
 
 | Band | WSPR Spots | RBN Spots | PSKR Spots | Peak SNR | Status |
 |------|-----------|-----------|------------|----------|--------|
-| 10m | 28,613 | 0 | 0 | +44 dB | Open |
-| 12m | 23,466 | 0 | 0 | +43 dB | Open |
-| 15m | 101,677 | 0 | 0 | +43 dB | Strong |
-| 17m | 93,541 | 0 | 0 | +44 dB | Strong |
-| 20m | 503,656 | 0 | 0 | +44 dB | Strong |
-| 30m | 189,954 | 0 | 0 | +45 dB | Strong |
-| 40m | 454,287 | 0 | 0 | +44 dB | Strong |
-| 80m | 119,623 | 0 | 0 | +44 dB | Strong |
-| 160m | 30,408 | 0 | 0 | +42 dB | Open |
+| 10m | 18,460 | 3,198 | 0 | +49 dB | Open |
+| 12m | 12,886 | 547 | 0 | +52 dB | Open |
+| 15m | 49,533 | 4,526 | 0 | +67 dB | Strong |
+| 17m | 41,305 | 3,922 | 0 | +60 dB | Open |
+| 20m | 199,448 | 24,519 | 0 | +69 dB | Strong |
+| 30m | 65,822 | 4,035 | 0 | +46 dB | Strong |
+| 40m | 143,337 | 29,447 | 0 | +68 dB | Strong |
+| 80m | 56,403 | 27,127 | 0 | +68 dB | Strong |
+| 160m | 16,950 | 1,517 | 0 | +68 dB | Open |
 
 ---
 
@@ -103,7 +103,7 @@ RBN archives lag ~24 hours; zeroes indicate no data in the window, not band clos
 | Source | Latest Date | Total Rows | Status |
 |--------|------------|------------|--------|
 | WSPR | 2026-09-22 | 12.68B | 100 days behind |
-| RBN | 2026-09-21 | 2.38B | 100 days behind |
+| RBN | 2026-09-21 | 2.38B | 101 days behind |
 | PSK Reporter | 2026-09-22 | 7.13B | 101 days behind |
 | Contest | Archive | 384.4M | Static |
 | Solar | 2026-09-22 | 78,338 | 101 days behind |
