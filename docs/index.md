@@ -26,9 +26,9 @@ For technical details on the model and methodology, see
 
 ![SFI](https://img.shields.io/badge/SFI_113-Moderate-2ea043?style=flat-square)
 ![Kp](https://img.shields.io/badge/Kp_2.67-Quiet-teal?style=flat-square)
-![Conditions](https://img.shields.io/badge/Conditions-Quiet_+_Radio_Blackout-teal?style=flat-square)
+![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
 
-*Updated 06:02 UTC · NOAA SWPC*
+*Updated 12:02 UTC · NOAA SWPC*
 
 ---
 
@@ -67,10 +67,10 @@ For technical details on the model and methodology, see
 
 | Destination | 10m | 12m | 15m | 17m | 20m | 30m | 40m | 60m | 80m | 160m |
 |-------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Europe (JN48) | — | — | — | FT8 | FT8 | FT8 | CW | CW | CW | CW |
-| Japan (PM95) | — | — | — | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
+| Europe (JN48) | — | — | — | CW | CW | CW | CW | CW | CW | CW |
+| Japan (PM95) | — | — | — | WSPR | WSPR | WSPR | WSPR | FT8 | FT8 | FT8 |
 | S. America (GG87) | — | — | — | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
-| Africa (KG33) | — | — | — | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR | WSPR |
+| Africa (KG33) | — | — | — | WSPR | WSPR | WSPR | WSPR | FT8 | FT8 | FT8 |
 | Oceania (QF56) | — | — | — | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
 | Caribbean (FK68) | — | — | — | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 | FT8 |
 
@@ -86,15 +86,15 @@ RBN archives lag ~24 hours; zeroes indicate no data in the window, not band clos
 
 | Band | WSPR Spots | RBN Spots | PSKR Spots | Peak SNR | Status |
 |------|-----------|-----------|------------|----------|--------|
-| 10m | 46,862 | 0 | 0 | +44 dB | Open |
-| 12m | 33,905 | 0 | 0 | +44 dB | Open |
-| 15m | 161,196 | 0 | 0 | +44 dB | Strong |
-| 17m | 166,703 | 0 | 0 | +44 dB | Strong |
-| 20m | 1.1M | 0 | 0 | +44 dB | Strong |
-| 30m | 542,962 | 0 | 0 | +45 dB | Strong |
-| 40m | 1.5M | 0 | 0 | +44 dB | Strong |
-| 80m | 330,283 | 0 | 0 | +44 dB | Strong |
-| 160m | 62,250 | 0 | 0 | +42 dB | Strong |
+| 10m | 37,671 | 0 | 0 | +44 dB | Open |
+| 12m | 29,187 | 0 | 0 | +43 dB | Open |
+| 15m | 139,944 | 0 | 0 | +44 dB | Strong |
+| 17m | 141,565 | 0 | 0 | +44 dB | Strong |
+| 20m | 824,256 | 0 | 0 | +44 dB | Strong |
+| 30m | 354,227 | 0 | 0 | +45 dB | Strong |
+| 40m | 836,287 | 0 | 0 | +44 dB | Strong |
+| 80m | 159,632 | 0 | 0 | +44 dB | Strong |
+| 160m | 33,604 | 0 | 0 | +42 dB | Open |
 
 ---
 
