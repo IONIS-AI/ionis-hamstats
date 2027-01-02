@@ -7,10 +7,10 @@ description: >-
 # Contest Calendar
 
 ![SFI](https://img.shields.io/badge/SFI_112-Moderate-2ea043?style=flat-square)
-![Kp](https://img.shields.io/badge/Kp_3.33-Unsettled-ffea00?style=flat-square)
-![Conditions](https://img.shields.io/badge/Conditions-Unsettled_+_Radio_Blackout-ffea00?style=flat-square)
+![Kp](https://img.shields.io/badge/Kp_2.0-Quiet-teal?style=flat-square)
+![Conditions](https://img.shields.io/badge/Conditions-Quiet-teal?style=flat-square)
 
-*Updated 06:00 UTC 2027-01-02*
+*Updated 09:02 UTC 2027-01-02*
 
 ---
 
@@ -30,14 +30,14 @@ description: >-
 
 *Top Band CW — 160m only, Friday evening start*
 
-**Experimental IONIS predictions from KI7MT (DN13) — current conditions (SFI 112, Kp 3.33)**
+**Experimental IONIS predictions from KI7MT (DN13) — current conditions (SFI 112, Kp 2.0)**
 
 | Destination | 160m | 
 |-------------|-----|
 | Europe (JN48) | CW | 
 | Japan (PM95) | FT8 | 
 | S. America (GG87) | FT8 | 
-| Africa (KG33) | WSPR | 
+| Africa (KG33) | FT8 | 
 | Oceania (QF56) | FT8 | 
 | Caribbean (FK68) | FT8 | 
 
@@ -54,7 +54,7 @@ description: >-
 | [CQ 160m SSB](https://www.cq160.com/) | Feb 26–28 | Fri 22:00 | 48 | SSB | 7w 6d |
 | [ARRL DX SSB](https://www.arrl.org/arrl-dx) | Mar 06–08 | Sat 00:00 | 48 | SSB | 8w 6d |
 | [CQ WPX SSB](https://www.cqwpx.com/) | Mar 27–29 | Sat 00:00 | 48 | SSB | 11w 6d |
-| [JIDX CW](https://jidx.org/) | Apr 10–11 | Sat 07:00 | 30 | CW | 14w |
+| [JIDX CW](https://jidx.org/) | Apr 10–11 | Sat 07:00 | 30 | CW | 13w 6d |
 | [CQ WPX CW](https://www.cqwpx.com/) | May 29–31 | Sat 00:00 | 48 | CW | 20w 6d |
 | [All Asian DX CW](https://www.jarl.org/English/4_Library/A-4-3_Contests/) | Jun 19–21 | Sat 00:00 | 48 | CW | 23w 6d |
 | [IARU HF Championship](https://www.arrl.org/iaru-hf-championship) | Jul 10–11 | Sat 12:00 | 24 | SSB/CW | 27w |
@@ -68,7 +68,7 @@ description: >-
 | [SAC SSB](https://www.sactest.net/) | Oct 16–17 | Sat 12:00 | 24 | SSB | 41w |
 | [CQ WW SSB](https://www.cqww.com/) | Oct 30–01 | Sat 00:00 | 48 | SSB | 42w 6d |
 | [WAE RTTY](https://www.darc.de/der-club/referate/conteste/wae-dx-contest/) | Nov 13–15 | Sat 00:00 | 48 | RTTY | 44w 6d |
-| [JIDX SSB](https://jidx.org/) | Nov 13–14 | Sat 07:00 | 30 | SSB | 45w |
+| [JIDX SSB](https://jidx.org/) | Nov 13–14 | Sat 07:00 | 30 | SSB | 44w 6d |
 | [CQ WW CW](https://www.cqww.com/) | Nov 27–29 | Sat 00:00 | 48 | CW | 46w 6d |
 | [ARRL 160m](https://www.arrl.org/160-meter) | Dec 03–05 | Fri 22:00 | 42 | CW | 47w 6d |
 | [ARRL 10m](https://www.arrl.org/10-meter) | Dec 11–13 | Sat 00:00 | 48 | SSB/CW | 48w 6d |
