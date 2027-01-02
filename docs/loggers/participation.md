@@ -9,7 +9,7 @@ description: >-
 Year-over-year participation data from **825,646**
 Cabrillo log submissions across major HF contests, 2008–2025.
 
-*Updated 00:02 UTC 2027-01-02*
+*Updated 03:00 UTC 2027-01-02*
 
 ---
 
